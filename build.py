@@ -186,6 +186,14 @@ if F:
     fan_html = f"""<section class="fans"><h2>Polecajki Ivo</h2><p class="bio-l">Kody rabatowe, kurs i konkursy - wszystko w jednym miejscu.</p><div class="rows">{"".join(rows)}</div>
 <p class="note small">{esc(F['codes_note'])}</p></section>
 <script>document.addEventListener('click',function(e){{var b=e.target.closest('.cp');if(!b)return;var c=b.dataset.code,i=b.querySelector('i');function ok(){{b.classList.add('ok');i.textContent='skopiowano!';setTimeout(function(){{b.classList.remove('ok');i.textContent='kopiuj'}},1800)}}try{{navigator.clipboard.writeText(c).then(ok,ok)}}catch(_){{ok()}}}});</script>"""
+LV = S.get("latest_video") or {}
+lv_html = ""
+if LV.get("id"):
+    lv_url = esc(LV.get("url") or f"https://www.youtube.com/watch?v={LV['id']}")
+    lv_html = f"""<section class="newvid"><a class="nv" href="{lv_url}" target="_blank" rel="noopener">
+<span class="nvbadge">▶ {esc(LV.get('label') or 'Najnowszy film')}</span>
+<span class="nvthumb"><img src="https://i.ytimg.com/vi/{esc(LV['id'])}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/{esc(LV['id'])}/hqdefault.jpg'" alt="{esc(LV.get('title',''))}" width="1280" height="720"><i class="nvplay" aria-hidden="true"></i></span>
+<span class="nvtxt"><b>{esc(LV.get('title',''))}</b><span class="nvbtn">{esc(LV.get('cta') or 'Zobacz najnowszy film')} <em>→</em></span></span></a></section>"""
 BY_SLUG = {p["slug"]: p for p in posts}
 apps = []
 for a in S.get("appearances", []):
@@ -200,6 +208,7 @@ home = f"""<section class="hero">
 <p class="tag">{esc(S['tagline'])}</p>
 <p class="bio">{esc(S['bio'])} <a class="more" href="{link('', 'o-ivo/')}">Więcej o Ivo →</a></p>
 </section>
+{lv_html}
 <section class="links"><div class="socials">{socials}</div>
 <a class="btn accent" href="mailto:{S['email']}?subject=Wsp%C3%B3%C5%82praca%20z%20IvoAdventures"><b>Współpraca z marką</b><span>napisz</span></a></section>
 {fan_html}
