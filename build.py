@@ -190,10 +190,10 @@ LV = S.get("latest_video") or {}
 lv_html = ""
 if LV.get("id"):
     lv_url = esc(LV.get("url") or f"https://www.youtube.com/watch?v={LV['id']}")
+    lv_img = esc(LV["thumb"]) if LV.get("thumb") else f"https://i.ytimg.com/vi/{esc(LV['id'])}/maxresdefault.jpg"
     lv_html = f"""<section class="newvid"><a class="nv" href="{lv_url}" target="_blank" rel="noopener">
-<span class="nvbadge">▶ {esc(LV.get('label') or 'Najnowszy film')}</span>
-<span class="nvthumb"><img src="https://i.ytimg.com/vi/{esc(LV['id'])}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/{esc(LV['id'])}/hqdefault.jpg'" alt="{esc(LV.get('title',''))}" width="1280" height="720"><i class="nvplay" aria-hidden="true"></i></span>
-<span class="nvtxt"><b>{esc(LV.get('title',''))}</b><span class="nvbtn">{esc(LV.get('cta') or 'Zobacz najnowszy film')} <em>→</em></span></span></a></section>"""
+<span class="nvthumb"><img src="{lv_img}" alt="{esc(LV.get('title',''))}" width="1280" height="720"><i class="nvplay" aria-hidden="true"></i></span>
+<span class="nvtxt"><span class="nvbadge">▶ {esc(LV.get('label') or 'Najnowszy film')}</span><b>{esc(LV.get('title',''))}</b><span class="nvbtn">{esc(LV.get('cta') or 'Zobacz najnowszy film')} <em>→</em></span></span></a></section>"""
 BY_SLUG = {p["slug"]: p for p in posts}
 apps = []
 for a in S.get("appearances", []):
