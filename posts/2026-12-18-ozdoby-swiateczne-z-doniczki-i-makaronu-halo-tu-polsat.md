@@ -1,91 +1,29 @@
 ---
-title: "5 ozdób świątecznych DIY z doniczki, pianki i makaronu do pływania - Ivo w „Halo tu Polsat”"
+title: "Święta z doniczki i makaronu do pływania - Ivo w „Halo tu Polsat”"
 date: 2026-12-18
-description: "Wieniec z makaronu do pływania, dzwonki z doniczek, kokarda z pianki pod panele. Iwona Kuziora (IvoAdventures) pokazała 5 tanich ozdób w „Halo tu Polsat”."
+description: "Iwona Kuziora (IvoAdventures) w przedświątecznym „Halo tu Polsat” pokazała dekoracje jak z drogiego sklepu, zrobione z doniczek, pianki i resztek tkanin."
 category: Telewizja i radio
 station: polsat
 image: img/tv/2026-12-18-halo-tu-polsat-wieniec-ivo.jpg
 ---
-Makaron do pływania, doniczka i podkład pod panele. Brzmi jak lista zakupów przed remontem, a to przepis na święta. W piątek **18 grudnia 2026** Ivo przyniosła do studia „Halo tu Polsat” pięć dekoracji, które wyglądają jak z drogiego sklepu, a powstają z rzeczy z marketu, piwnicy i kuchennej szuflady.
+**Niecały tydzień przed Wigilią Iwona Kuziora, czyli Ivo z IvoAdventures, znów była gościnią „Halo tu Polsat”. W piątkowym wydaniu 18 grudnia 2026 udowodniła, że świąteczny blask nie musi kosztować fortuny, a najlepsze dekoracje potrafią zacząć się w dziale budowlanym.**
 
-Przy stole towarzyszyli jej prowadzący Paulina Sykut-Jeżyna i Tomasz Wolny. Poniżej masz wszystkie pomysły w wersji do zrobienia w domu, jeszcze przed Wigilią.
-
-## 1. Puszysty wieniec z makaronu do pływania
-
-Latem pływa w basenie, zimą wisi na drzwiach.
-
-**Potrzebujesz:** piankowego makaronu do pływania, mocnej taśmy, materiału (u Ivo czerwony w kratkę) i dużej kokardy.
-
-1. Zwiń makaron w koło i sklej końce taśmą.
-2. Potnij materiał na małe kawałki, każdy złap w środku i zmarszcz.
-3. Mocuj je w piance jeden obok drugiego. Im gęściej, tym bardziej puszysty wieniec.
-4. Na górze dodaj kokardę.
-
-**Wskazówka:** to świetny sposób na starą zasłonę, obrus albo sukienkę, której nikt już nie nosi.
-
-## 2. Wielka kokarda na czubek choinki
+Na stole w biało-różowe pasy wylądowały rzeczy, które mało komu kojarzą się z Bożym Narodzeniem: ceramiczne doniczki, papierowe torebki, pianka pod panele i piankowy makaron do pływania. Obok stały gotowe ozdoby i dopiero one zdradzały, dokąd to wszystko zmierza. Makaron zamienił się w puszysty czerwony wieniec, a doniczki w złote dzwony.
 
 ![Iwona Kuziora i Tomasz Wolny z wielką różową kokardą w studiu Halo tu Polsat](../../img/tv/2026-12-18-halo-tu-polsat-kokarda.jpg)
 
-Gwiazda może mieć w tym roku wolne. Sekret tej kokardy to **cienka pianka pod panele**: trzyma kształt, a jest tak lekka, że czubek choinki się nie ugina.
+Program prowadzili **Paulina Sykut-Jeżyna i Tomasz Wolny**, którzy szybko przestali być tylko widzami. Najwięcej emocji wzbudziła ogromna różowa kokarda. Żeby trafiła na sam czubek studyjnej choinki, Tomasz Wolny podniósł Paulinę Sykut-Jeżynę, a ona własnoręcznie ją tam umieściła. Kokarda została na drzewku do końca wejścia i skradła scenografię.
 
-**Potrzebujesz:** pianki pod panele, tkaniny (u Ivo różowy welur), kleju i trytki.
+![Iwona Kuziora i Tomasz Wolny ze złotymi dzwonkami z doniczek, obok Paulina Sykut-Jeżyna](../../img/tv/2026-12-18-halo-tu-polsat-dzwonki.jpg)
 
-1. Wytnij z pianki pas i oklej go tkaniną.
-2. Złóż w dwie pętle i ściśnij środek trytką.
-3. Zakryj środek paskiem materiału i dodaj długie szarfy, które spłyną po choince.
+Śmiechu nie brakowało też przy złotych dzwonach, które prowadzący z ciekawością oglądali z każdej strony, i przy wielkiej śnieżynce z papierowych torebek. Całości dopełniły małe, błyszczące choinki, tym razem bez ani jednej igły.
 
-Dokładne wymiary i cała metoda są we wpisie [Wielka kokarda z pianki pod panele](../wielka-kokarda-z-pianki-pod-panele/).
+![Iwona Kuziora prezentuje śnieżynkę z papierowych torebek w Halo tu Polsat](../../img/tv/2026-12-18-halo-tu-polsat-sniezynka.jpg)
 
-## 3. Złote dzwonki z doniczek
+To cała Ivo: zanim coś trafi do kosza, dostaje u niej drugą szansę. Z „Halo tu Polsat” jest związana od 2024 roku jako ekspertka DIY, a świąteczne wejścia stały się już małą tradycją. Rok temu w niedzielnym wydaniu programu pokazywała [ozdoby z podkładu pod panele](../swiateczne-ozdoby-z-podkladu-pod-panele-halo-tu-polsat/).
 
-![Iwona Kuziora pokazuje złote dzwonki z ceramicznych doniczek w Halo tu Polsat](../../img/tv/2026-12-18-halo-tu-polsat-dzwonki.jpg)
-
-Odwracasz doniczkę do góry dnem i już widzisz dzwonek.
-
-**Potrzebujesz:** ceramicznych doniczek, złotej farby w sprayu, sznurka i bombek.
-
-1. Pomaluj doniczki na złoto i zostaw do wyschnięcia.
-2. Przywiąż bombkę do sznurka, to będzie serce dzwonka.
-3. Przeciągnij sznurek przez dziurkę w dnie i zawiąż pętelkę do powieszenia.
-
-**Wskazówka:** doniczka jest ciężka, więc wieszaj dzwonki na solidnym haczyku albo postaw je na stole. Maluj na zewnątrz lub przy otwartym oknie.
-
-## 4. Choinki, które nie gubią igieł
-
-**Potrzebujesz:** styropianowych stożków, kleju i błyskotek: koralików, girlandy albo małych bombek.
-
-1. Zacznij od dołu stożka i oklejaj go w górę, rząd po rzędzie.
-2. Jedną choinkę zrób ze srebrnych kuleczek, drugą ze złotej girlandy.
-3. Ustaw je razem na talerzu lub tacy.
-
-**Wskazówka:** jedna jest ładna, ale trzy różnej wysokości to już dekoracja całego stołu. Klej najpierw wypróbuj na spodzie, bo zbyt gorący topi styropian.
-
-## 5. Śnieżynka z papierowych torebek
-
-![Iwona Kuziora z przestrzenną śnieżynką z papierowych torebek](../../img/tv/2026-12-18-halo-tu-polsat-sniezynka.jpg)
-
-Najtańsza z całej piątki, a robi największe wrażenie.
-
-**Potrzebujesz:** kilkunastu papierowych torebek, kleju, nożyczek i sznurka.
-
-1. Sklej torebki płasko jedna na drugiej.
-2. Wytnij ozdobny brzeg na otwartym końcu.
-3. Rozłóż całość jak wachlarz i sklej pierwszą torebkę z ostatnią.
-
-Lubisz papierowe ozdoby? Zobacz też [wielką papierową gwiazdę](../wielka-papierowa-gwiazda-diy/).
-
-## Od czego zacząć, jeśli masz tylko jeden wieczór?
-
-- **Masz papierowe torebki?** Zrób śnieżynkę.
-- **Chcesz odmienić choinkę?** Postaw na kokardę.
-- **Szukasz ozdoby na wigilijny stół?** Wybierz choinki ze stożków.
-- **Masz w szafie stary materiał?** Zrób wieniec na drzwi.
-
-Zanim coś wyrzucisz, popatrz na to jeszcze raz. Może to nie śmieć, tylko ozdoba, która czeka na złotą farbę.
-
-**Źródło i nagranie:** [halotu.polsat.pl - Wyglądają jak dekoracje z drogich sklepów. Z łatwością zrobisz je w domu](https://halotu.polsat.pl/artykuly-wideo/video-wygladaja-jak-dekoracje-z-drogich-sklepow-z-latwoscia-zrobis,nId,23590167)
+**Nagranie występu:** [zobacz na halotu.polsat.pl](https://halotu.polsat.pl/artykuly-wideo/video-wygladaja-jak-dekoracje-z-drogich-sklepow-z-latwoscia-zrobis,nId,23590167)
 
 *Zdjęcia: Dariusz Gałązka/AKPA*
 
-Więcej występów Ivo w telewizji i radiu znajdziesz w kategorii [Telewizja i radio](../../kategoria/telewizja-i-radio/).
+Wszystkie występy Ivo znajdziesz w kategorii [Telewizja i radio](../../kategoria/telewizja-i-radio/).
