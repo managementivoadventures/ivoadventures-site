@@ -4,6 +4,7 @@ date: 2026-12-18
 description: "Iwona Kuziora (IvoAdventures) w przedświątecznym „Halo tu Polsat” pokazała dekoracje jak z drogiego sklepu, zrobione z doniczek, pianki i resztek tkanin."
 category: Telewizja i radio
 station: polsat
+pinned: true
 image: img/tv/2026-12-18-halo-tu-polsat-wieniec-ivo.jpg
 ---
 **Niecały tydzień przed Wigilią Iwona Kuziora, czyli Ivo z IvoAdventures, znów była gościnią „Halo tu Polsat”. W piątkowym wydaniu 18 grudnia 2026 udowodniła, że świąteczny blask nie musi kosztować fortuny, a najlepsze dekoracje potrafią zacząć się w dziale budowlanym.**

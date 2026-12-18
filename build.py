@@ -195,6 +195,14 @@ if LV.get("id"):
 <span class="nvthumb"><img src="{lv_img}" alt="{esc(LV.get('title',''))}" width="1280" height="720"><i class="nvplay" aria-hidden="true"></i></span>
 <span class="nvtxt"><span class="nvbadge">▶ {esc(LV.get('label') or 'Najnowszy film')}</span><b>{esc(LV.get('title',''))}</b><span class="nvbtn">{esc(LV.get('cta') or 'Zobacz najnowszy film')} <em>→</em></span></span></a></section>"""
 BY_SLUG = {p["slug"]: p for p in posts}
+FP = S.get("featured_post") or {}
+fp = BY_SLUG.get(FP.get("post", ""))
+fp_html = ""
+if fp:
+    fp_img = FP.get("thumb") or thumb_of(fp, "")
+    fp_html = f"""<section class="newvid"><a class="nv" href="{link('', 'aktualnosci/' + fp['slug'] + '/')}">
+<span class="nvthumb"><img src="{esc(fp_img)}" alt="{esc(fp['title'])}" width="1280" height="720"></span>
+<span class="nvtxt"><span class="nvbadge">{esc(FP.get('label') or 'Polecany artykuł')}</span><b>{esc(fp['title'])}</b><span class="nvbtn">{esc(FP.get('cta') or 'Przeczytaj artykuł')} <em>→</em></span></span></a></section>"""
 apps = []
 for a in S.get("appearances", []):
     p = BY_SLUG.get(a["post"])
@@ -208,6 +216,7 @@ home = f"""<section class="hero">
 <p class="tag">{esc(S['tagline'])}</p>
 <p class="bio">{esc(S['bio'])} <a class="more" href="{link('', 'o-ivo/')}">Więcej o Ivo →</a></p>
 </section>
+{fp_html}
 {lv_html}
 <section class="links"><div class="socials">{socials}</div>
 <a class="btn accent" href="mailto:{S['email']}?subject=Wsp%C3%B3%C5%82praca%20z%20IvoAdventures"><b>Współpraca z marką</b><span>napisz</span></a></section>
